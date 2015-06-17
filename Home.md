@@ -4,15 +4,15 @@
 Github repository URL: https://github.com/parinam/hw2_chicago_data_challenge/
 Structure of github repository 'hw2_chicago_data_challenge'
 
-1. 'tests' folder which has two files namely: 
-   * testData' folder: (https://github.com/parinam/hw2_chicago_data_challenge/tree/master/tests), consisting of all the test data of unit test cases and 
-   * Unit Test Case file: 'highBirthRateTest.php'[Comments to each method and execution steps are in the file]
+1. 'tests' folder consists of: 
+   * testData' folder: (https://github.com/parinam/hw2_chicago_data_challenge/tree/master/tests), for unit tests.
+   * Unit Test Case file: 'highBirthRateTest.php'[File has comments for each method along with the execution steps]
 2. Two csv files namely:
    * Public_Health_Statistics_-_Births_and_birth_rates_in_Chicago__by_year__1999___2009.csv
    * Public_Health_Statistics_-_Low_birth_weight_in_Chicago__by_year__1999___2009.csv
-3. README.md- describing high level description of the homework
-4. highBirthRate.php - Program to call the methods, print out the output based on user input- Console Based.[Comments to what the program does and execution steps are in the file]
-5. highBirthRatelib.php - Actual Program which describes what method(s) you used to connect the data to a "solution". [Comments are added for each method along with the steps to execute] 
+3. README.md- describes Homework2 at a high level
+4. highBirthRate.php - [Program to call methods, print out the output based on user input- Console Based].[File has comments for each method along with the execution steps]
+5. highBirthRatelib.php - [Program describing what method(s) were used to connect the data to a "solution"]. [Comments are added for each method along with the steps to execute] 
 
 ### **Two Data sets involved:**
 The data sets were taken from 'City of Chicago Data Portal at https://data.cityofchicago.org/'.
@@ -22,12 +22,12 @@ The data sets were taken from 'City of Chicago Data Portal at https://data.cityo
 2. Public Health Statistics - Low birth weight in Chicago, by year, 1999 – 2009- https://data.cityofchicago.org/Health-Human-Services/Public-Health-Statistics-Low-birth-weight-in-Chica/fbxr-9u99
 
 #### **What problem I am trying to solve**:
-1. I am trying to solve 'High Birth Rate' for the year 1999 and 2000 by correlating the two datasets: 'Public Health Statistics - Births and birth rates in Chicago, by year, 1999 – 2009' and 'Public Health Statistics - Low birth weight in Chicago, by year, 1999 – 2009' 
+1. Solution- Calculating 'High Birth Rate' for the year '1999' and '2000' by correlating the two datasets: 'Public Health Statistics - Births and birth rates in Chicago, by year, 1999 – 2009' and 'Public Health Statistics - Low birth weight in Chicago, by year, 1999 – 2009' 
 2. Parsed the two data sets and stored in an array 
-3. I calculated 'High Birth Rate' for each community area under Chicago by using self defined correlation as given in the 'highBirthRatelib.php' file 
+3. Calculated 'High Birth Rate' for each 'community area' under Chicago by self defined correlation as given in the 'highBirthRatelib.php' file 
 
 #### **What method(s) were used to connect the data to a "solution**:
-Description of each method is described in docblocks in file highBirthRatelib.php
+Brief description of each method is mentioned in the docblocks of file highBirthRatelib.php
 
 1. public function parseTotalBirth1999Csv($file)
 2. public function getAreaIdInfo()
@@ -40,7 +40,8 @@ Description of each method is described in docblocks in file highBirthRatelib.ph
 9. public function getHighBirth2000($total_births, $low_birth_weight)
 
 #### **Unit Test Cases**
-There are 13 unit test cases for the above methods which runs in less than 30 ms. The test data for testing the unit test cases is under: https://github.com/parinam/hw2_chicago_data_challenge/tree/master/tests/testData
+There are 13 unit test cases for the above methods which runs in less than 30 ms. 
+Test data for unit test cases is under testData Folder: https://github.com/parinam/hw2_chicago_data_challenge/tree/master/tests/testData
 
 1. public function testForInvalidFile()
 2. public function testNoFileProvided()
