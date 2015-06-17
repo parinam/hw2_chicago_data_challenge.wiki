@@ -3,6 +3,7 @@
 
 Github repository URL: https://github.com/parinam/hw2_chicago_data_challenge/
 Structure of github repository 'hw2_chicago_data_challenge'
+
 1. 'tests' folder which has two files namely: 
    testData' folder: (https://github.com/parinam/hw2_chicago_data_challenge/tree/master/tests), consisting of all the test data of unit test cases and 
    Unit Test Case file: 'highBirthRateTest.php'[Comments to each method and execution steps are in the file]
@@ -25,7 +26,9 @@ The data sets were taken from 'City of Chicago Data Portal at https://data.cityo
 2. I calculated 'High Birth Rate' for each community area under Chicago by using self defined correlation as given in the 'highBirthRatelib.php' file 
 
 #### **What method(s) were used to connect the data to a "solution**:
+
 Description of each method is described in docblocks in file highBirthRatelib.php
+
 1. public function parseTotalBirth1999Csv($file)
 2. public function getAreaIdInfo()
 3. public function checkFilePath($file)
