@@ -4,11 +4,11 @@
 Github repository URL: https://github.com/parinam/hw2_chicago_data_challenge/
 Structure of github repository 'hw2_chicago_data_challenge'
 1. 'tests' folder which has two files namely: 
-   ->'testData' folder (https://github.com/parinam/hw2_chicago_data_challenge/tree/master/tests), consisting of all the test data of unit test cases and 
-   -> Unit Test Case file 'highBirthRateTest.php'[Comments to each method and execution steps are in the file]
+   * testData' folder: (https://github.com/parinam/hw2_chicago_data_challenge/tree/master/tests), consisting of all the test data of unit test cases and 
+   * Unit Test Case file: 'highBirthRateTest.php'[Comments to each method and execution steps are in the file]
 2. Two csv files namely:
-   -> Public_Health_Statistics_-_Births_and_birth_rates_in_Chicago__by_year__1999___2009.csv
-   -> Public_Health_Statistics_-_Low_birth_weight_in_Chicago__by_year__1999___2009.csv
+   * Public_Health_Statistics_-_Births_and_birth_rates_in_Chicago__by_year__1999___2009.csv
+   * Public_Health_Statistics_-_Low_birth_weight_in_Chicago__by_year__1999___2009.csv
 3. README.md- describing high level description of the homework
 4. highBirthRate.php - Program to call the methods, print out the output based on user input- Console Based.[Comments to what the program does and execution steps are in the file]
 5. highBirthRatelib.php - Actual Program which describes what method(s) you used to connect the data to a "solution". [Comments are added for each method along with the steps to execute] 
