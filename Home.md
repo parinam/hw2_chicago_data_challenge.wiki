@@ -15,10 +15,9 @@ Structure of github repository 'hw2_chicago_data_challenge'
 5. highBirthRatelib.php - [Program describing what method(s) were used to connect the data to a "solution"]. [Comments are added for each method along with the steps to execute] 
 
 ### **Two Data sets involved:**
-The data sets were taken from 'City of Chicago Data Portal at https://data.cityofchicago.org/'.
-#### First Data Set:
+The data sets were taken from 'City of Chicago Data Portal at https://data.cityofchicago.org/'
+
 1. Public Health Statistics - Births and birth rates in Chicago, by year, 1999 – 2009- https://data.cityofchicago.org/Health-Human-Services/Public-Health-Statistics-Births-and-birth-rates-in/4arr-givg
-#### **Second Data Set:**
 2. Public Health Statistics - Low birth weight in Chicago, by year, 1999 – 2009- https://data.cityofchicago.org/Health-Human-Services/Public-Health-Statistics-Low-birth-weight-in-Chica/fbxr-9u99
 
 #### **What problem I am trying to solve**:
